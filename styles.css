@@ -1089,6 +1089,8 @@ body {
 @media (max-width: 860px) {
   body {
     padding: 8px;
+    flex-direction: column;
+    align-items: center;
   }
 
   .window-body {
@@ -1101,10 +1103,52 @@ body {
     padding-bottom: 20px;
   }
 
+  .feed-area {
+    padding: 16px 12px;
+  }
+
+  .feed-stack {
+    padding-top: 36px;
+    gap: 32px;
+  }
+
+  .sleeping-cat {
+    top: -40px;
+    right: 12px;
+    width: 68px;
+  }
+
+  .project-card .post-content,
+  .project-card:nth-child(even) .post-content {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .post-footer {
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .post-tech-pills {
+    width: 100%;
+  }
+
+  .tech-pill {
+    white-space: nowrap;
+  }
+
+  .post-actions {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
   .playlist-widget {
-    left: 12px;
-    bottom: 12px;
-    width: 256px;
+    position: static;
+    width: 100%;
+    max-width: 300px;
+    margin: 14px auto 22px;
   }
 
   .feed-area {
