@@ -281,14 +281,14 @@ body {
 
 .profile-bio-box {
   margin: 0 12px 12px;
-  padding: 10px 12px;
+  padding: 11px 13px;
   background: var(--window-bg);
   border: 1.5px solid var(--pill-border);
   border-radius: 10px;
-  font-size: 0.78rem;
-  line-height: 1.48;
+  font-size: 0.76rem;
+  line-height: 1.5;
   color: var(--ink-main);
-  text-align: left;
+  text-align: justify;
   display: flex;
   flex-direction: column;
   gap: 8px;
