@@ -804,12 +804,12 @@ body {
 /* Mini Player Playlist.exe no Canto Esquerdo */
 .playlist-widget {
   position: fixed;
-  left: 18px;
-  bottom: 18px;
-  width: 214px;
+  left: 14px;
+  bottom: 14px;
+  width: 178px;
   background: var(--window-bg);
-  border: 2px solid var(--window-border);
-  border-radius: 11px;
+  border: 1.5px solid var(--window-border);
+  border-radius: 10px;
   box-shadow: var(--shadow-soft);
   z-index: 40;
   overflow: visible;
@@ -817,9 +817,9 @@ body {
 
 .playlist-titlebar {
   background: linear-gradient(90deg, var(--grad-end), var(--grad-start));
-  padding: 4px 10px;
+  padding: 3px 8px;
   border-bottom: 1.5px solid var(--window-border);
-  border-radius: 9px 9px 0 0;
+  border-radius: 8px 8px 0 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -836,7 +836,7 @@ body {
 
 .playlist-title-text {
   font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
+  font-size: 0.64rem;
   font-weight: 700;
   color: var(--grad-ink);
 }
@@ -870,33 +870,33 @@ body {
 }
 
 .playlist-body {
-  padding: 10px 10px 14px;
+  padding: 7px 8px 11px;
   position: relative;
 }
 
 .playlist-top {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 10px;
+  gap: 10px;
+  margin-bottom: 7px;
 }
 
 .album-wrap {
   position: relative;
-  width: 54px;
-  height: 54px;
+  width: 42px;
+  height: 42px;
   flex-shrink: 0;
 }
 
 .cd-disc {
   position: absolute;
-  top: 4px;
-  right: -10px;
-  width: 46px;
-  height: 46px;
+  top: 3px;
+  right: -8px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background:
-    radial-gradient(circle at center, var(--window-bg) 0 7px, var(--pill-border) 7px 9px, transparent 9px),
+    radial-gradient(circle at center, var(--window-bg) 0 5px, var(--pill-border) 5px 7px, transparent 7px),
     conic-gradient(from 40deg, #e5e7eb, #f3d5ff, #dbeafe, #fce7f3, #e5e7eb);
   border: 1.5px solid var(--pill-border);
   z-index: 1;
@@ -915,13 +915,13 @@ body {
 .album-cover-frame {
   position: relative;
   z-index: 2;
-  width: 54px;
-  height: 54px;
-  border-radius: 7px;
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
   border: 1.5px solid var(--pill-border);
   overflow: hidden;
   background: var(--panel-bg);
-  box-shadow: 0 3px 8px rgba(74, 58, 89, 0.12);
+  box-shadow: 0 2px 6px rgba(74, 58, 89, 0.12);
 }
 
 .album-cover {
@@ -942,19 +942,19 @@ body {
 .track-info-box {
   background: var(--panel-bg);
   border: 1.5px solid var(--pill-border);
-  border-radius: 7px;
-  padding: 5px 7px;
+  border-radius: 6px;
+  padding: 4px 6px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 1px;
 }
 
 .track-line {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   font-family: 'Space Mono', monospace;
-  font-size: 0.64rem;
+  font-size: 0.58rem;
   color: var(--ink-main);
   white-space: nowrap;
   overflow: hidden;
@@ -977,24 +977,21 @@ body {
 }
 
 .track-hearts {
-  text-align: center;
-  font-size: 0.62rem;
-  letter-spacing: 2px;
-  color: var(--pill-border);
+  display: none;
 }
 
 .playlist-progress-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 6px;
+  gap: 6px;
+  margin-bottom: 5px;
 }
 
 .time-label {
   font-family: 'Space Mono', monospace;
-  font-size: 0.64rem;
+  font-size: 0.56rem;
   color: var(--ink-muted);
-  min-width: 32px;
+  min-width: 28px;
 }
 
 .progress-track {
@@ -1017,19 +1014,19 @@ body {
 .playlist-controls {
   position: absolute;
   left: 50%;
-  bottom: -14px;
+  bottom: -12px;
   transform: translateX(-50%);
   display: flex;
   align-items: center;
 }
 
 .ctrl-side {
-  width: 28px;
-  height: 22px;
+  width: 24px;
+  height: 19px;
   border: 1.5px solid var(--pill-border);
   background: var(--window-bg);
   color: var(--ink-muted);
-  font-size: 0.66rem;
+  font-size: 0.6rem;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -1038,13 +1035,13 @@ body {
 }
 
 .ctrl-side:first-child {
-  border-radius: 7px 0 0 7px;
-  padding-right: 5px;
+  border-radius: 6px 0 0 6px;
+  padding-right: 4px;
 }
 
 .ctrl-side:last-child {
-  border-radius: 0 7px 7px 0;
-  padding-left: 5px;
+  border-radius: 0 6px 6px 0;
+  padding-left: 4px;
 }
 
 .ctrl-side:hover {
@@ -1053,15 +1050,15 @@ body {
 }
 
 .ctrl-play {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   border: 1.5px solid var(--pill-border);
   background: var(--window-bg);
   color: var(--ink-main);
-  font-size: 0.76rem;
+  font-size: 0.7rem;
   cursor: pointer;
-  margin: 0 -6px;
+  margin: 0 -5px;
   z-index: 2;
   display: inline-flex;
   align-items: center;
