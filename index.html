@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio-Nicoli.exe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="desktop-bg" aria-hidden="true"></div>
+
+  <div class="os-window" id="osWindow">
+    <!-- Barra de Título -->
+    <header class="window-titlebar">
+      <div class="titlebar-left">
+        <svg class="pixel-cat-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 19L3 6L9 11L12 5L15 11L21 6L20 19H4Z" fill="currentColor" />
+          <circle cx="9.5" cy="14" r="1.3" fill="#ffffff" />
+          <circle cx="14.5" cy="14" r="1.3" fill="#ffffff" />
+        </svg>
+        <span class="window-title-text">Portfólio-Nicoli.exe</span>
+      </div>
+
+      <div class="window-controls" aria-hidden="true">
+        <span class="win-dot dot-min"></span>
+        <span class="win-dot dot-max"></span>
+        <span class="win-dot dot-close"></span>
+      </div>
+    </header>
+
+    <!-- Barra de Navegação / Endereço -->
+    <div class="window-toolbar">
+      <div class="toolbar-nav">
+        <a href="#projetos" class="tool-circle" title="Projetos" aria-label="Ir para projetos">←</a>
+        <a href="#skills" class="tool-circle" title="Skills" aria-label="Ir para habilidades">→</a>
+        <a href="#topo" class="tool-circle" title="Início" aria-label="Início">⌂</a>
+        <button type="button" class="tool-circle" id="themeToggle" title="Alternar tema claro/escuro" aria-label="Alternar tema claro ou escuro">◐</button>
+      </div>
+
+      <div class="address-bar">
+        <span class="address-label">GitHub</span>
+        <span class="address-sep">|</span>
+        <a href="https://github.com/niickcodes" target="_blank" rel="noreferrer" class="address-url">
+          https://github.com/niickcodes
+        </a>
+        <span class="address-star" aria-hidden="true">☆</span>
+      </div>
+
+      <div class="toolbar-clock" id="liveClock">10:30 PM</div>
+    </div>
+
+    <!-- Corpo da Janela: Sidebar + Feed -->
+    <div class="window-body">
+      <!-- Sidebar Esquerda -->
+      <aside class="sidebar">
+        <!-- Cartão de Perfil -->
+        <section class="side-card profile-card">
+          <div class="profile-banner"></div>
+          <div class="profile-avatar-wrap">
+            <img src="assets/avatar-insta.jpg" alt="Foto de perfil de Nicoli Santos (@nickw4yne)" class="profile-avatar" />
+          </div>
+          <h1 class="profile-name">Nicoli Santos</h1>
+          <div class="profile-bio-box">
+            <p>
+              Formada em Análise e Desenvolvimento de Sistemas (ADS) no Litoral Norte de SP, com foco em Dados, Inteligência Artificial e Segurança Web.
+            </p>
+            <p>
+              Desenvolvo projetos com impacto social, modelos preditivos, APIs e interfaces acessíveis - unindo técnica, boas práticas (OWASP &amp; LGPD) e identidade visual.
+            </p>
+          </div>
+          <div class="profile-contacts">
+            <a href="https://github.com/niickcodes" target="_blank" rel="noreferrer" class="contact-pill-link">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-val">github.com/niickcodes</span>
+            </a>
+            <div class="contact-email-wrap">
+              <a href="mailto:dnicolisantos19@gmail.com" class="contact-pill-link contact-email-link">
+                <span class="contact-label">E-mail</span>
+                <span class="contact-val">dnicolisantos19@gmail.com</span>
+              </a>
+              <button type="button" class="copy-mini-btn" id="copyEmailBtn" title="Copiar e-mail" aria-label="Copiar e-mail">⧉</button>
+            </div>
+            <a href="tel:+5512992203393" class="contact-pill-link">
+              <span class="contact-label">Telefone</span>
+              <span class="contact-val">(12) 99220-3393</span>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="contact-pill-link">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-val">Acessar perfil ↗</span>
+            </a>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- Skills & Stack -->
+        <section class="side-card sidebar-skills-card" id="skills" aria-label="Skills e Stack">
+          <div class="sidebar-skills-header">
+            <span>SKILLS &amp; STACK</span>
+          </div>
+          <div class="sidebar-skills-pills">
+            <span class="tech-pill">React / TS</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Python / ML</span>
+            <span class="tech-pill">Node.js / APIs</span>
+            <span class="tech-pill">Java / Spring</span>
+            <span class="tech-pill">OWASP Sec</span>
+            <span class="tech-pill">PostgreSQL</span>
+          </div>
+        </section>
+
+        <!-- Pill de Status -->
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>6 PROJETOS • DISPONÍVEL</span>
+        </div>
+      </aside>
+
+      <!-- Feed Principal -->
+      <main class="feed-area" id="topo">
+        <div id="projetos" class="feed-stack">
+          <!-- Projeto 1 -->
+          <article class="post-window project-card has-sleeping-cat" data-lang="Python" data-title="sistema-preditivo-violencia-domestica-ln Python Machine Learning SSP-SP Litoral Norte Gemini Pandas Scikit-Learn LightGBM">
+            <img src="assets/cat-8bit.png" alt="" class="sleeping-cat" aria-hidden="true" />
+            <div class="post-header">
+              <span class="post-title">Sistema Preditivo no Combate a Violência Contra Mulher</span>
+              <div class="post-badges">
+                <span class="post-pill">PYTHON</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-preditivo.jpg" alt="Prévia do Sistema Preditivo de Patrulhamento Preventivo no Litoral Norte de SP" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  Este projeto aplica técnicas de Ciência de Dados no enfrentamento à violência contra a mulher, oferecendo um sistema de apoio à decisão para o patrulhamento preventivo nos municípios do Litoral Norte de São Paulo (Caraguatatuba, Ubatuba, São Sebastião e Ilhabela), a partir de registros oficiais da SSP-SP referentes ao período de 2023 a 2026.
+                </p>
+                <p>
+                  Combina higienização e deduplicação de Boletins de Ocorrência, modelos de Aprendizado de Máquina supervisionado e não supervisionado (Random Forest, Regressão Logística, LightGBM e K-Means) para previsão de risco por turno e região, além de um assistente conversacional com a Google Gemini API para gerar análises e painéis sob demanda.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#PYTHON</span>
+                  <span class="tech-pill">#SCIKIT-LEARN</span>
+                  <span class="tech-pill">#LIGHTGBM</span>
+                  <span class="tech-pill">#PANDAS</span>
+                  <span class="tech-pill">#GEMINI API</span>
+                </div>
+                <a href="https://github.com/niickcodes/sistema-preditivo-violencia-domestica-ln" target="_blank" rel="noreferrer" class="post-link-btn">
+                  Ver repositório →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="post-window project-card" data-lang="TypeScript" data-title="zambo-povo-preto site TypeScript Next.js React Tailwind Cloudflare">
+            <div class="post-header">
+              <span class="post-title">Site Institucional Zambô</span>
+              <div class="post-badges">
+                <span class="post-pill">TYPESCRIPT</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-zambo-site.jpg" alt="Prévia do Site Institucional Zambô" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  Site institucional do Ponto de Cultura Zambô desenvolvido para apresentar a história do projeto, indicadores de impacto, membros, apoiadores e uma área dedicada de transparência com documentos públicos organizados por ano e categoria.
+                </p>
+                <p>
+                  Conta com página inicial editorial, seções dedicadas para história, portal de transparência e painel administrativo, além de interface responsiva para desktop e mobile com integração via OpenNext e Wrangler para preview e deploy no Cloudflare Workers.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#NEXT.JS 16</span>
+                  <span class="tech-pill">#REACT 19</span>
+                  <span class="tech-pill">#TYPESCRIPT</span>
+                  <span class="tech-pill">#TAILWIND CSS 4</span>
+                  <span class="tech-pill">#OPENNEXT</span>
+                </div>
+                <div class="post-actions">
+                  <a href="https://site.xn--zambpovopreto-slb.com.br/" target="_blank" rel="noreferrer" class="post-link-outline">
+                    Site no ar ↗
+                  </a>
+                  <a href="https://github.com/zambo-povo-preto/site" target="_blank" rel="noreferrer" class="post-link-btn">
+                    Ver repositório →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="post-window project-card" data-lang="TypeScript" data-title="sus-transparente TypeScript React Tailwind CSS SUS filas gargalos">
+            <div class="post-header">
+              <span class="post-title">SUS Transparente</span>
+              <div class="post-badges">
+                <span class="post-pill">TYPESCRIPT</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-sus.png" alt="Prévia da plataforma SUS Transparente" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  Protótipo de transparência explicável para filas de regulação da saúde pública (especialidades, exames complexos e cirurgias), desenvolvido para o 1º Hackathon Tech Girls com foco no tema Saúde Pública.
+                </p>
+                <p>
+                  Conecta duas visões em tempo real sobre os mesmos dados: na visão do cidadão (LGPD e acessibilidade com aumento de fonte), permite consultar a posição na fila por protocolo sintético, faixa estimada de espera e pendências; na visão da gestão, revela gargalos regionais por falta de agenda, equipamento, anestesista ou desistências.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#REACT</span>
+                  <span class="tech-pill">#TYPESCRIPT</span>
+                  <span class="tech-pill">#TAILWIND CSS</span>
+                  <span class="tech-pill">#LGPD</span>
+                </div>
+                <a href="https://github.com/niickcodes/sus-transparente" target="_blank" rel="noreferrer" class="post-link-btn">
+                  Ver repositório →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 4 -->
+          <article class="post-window project-card" data-lang="JavaScript" data-title="ecommerce-security-owasp-lab JavaScript React Express PostgreSQL OWASP Vite">
+            <div class="post-header">
+              <span class="post-title">Patas Artesanatos (OWASP Lab)</span>
+              <div class="post-badges">
+                <span class="post-pill">JAVASCRIPT</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-owasp.jpg" alt="Prévia do e-commerce Patas Artesanatos OWASP Lab" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  O Patas Artesanatos (OWASP Lab) é uma plataforma de e-commerce voltada para a venda de bichinhos e mimos artesanais, desenvolvida em monorepo com frontend em React e backend em Node.js e Express. O projeto foi estruturado e auditado seguindo as diretrizes do OWASP Top 10, unindo uma experiência acolhedora de compra a boas práticas reais de segurança da informação.
+                </p>
+                <p>
+                  Na camada de proteção, aplica consultas parametrizadas no PostgreSQL contra SQL Injection (A03), armazenamento seguro de senhas com bcrypt (A07), controle de acesso e validação de sessão contra IDOR/BOLA (A01) e cabeçalhos HTTP como CSP e X-Frame-Options contra XSS e Clickjacking, além de rotinas automatizadas com registro e auditoria de transações.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#JAVASCRIPT</span>
+                  <span class="tech-pill">#REACT 19</span>
+                  <span class="tech-pill">#NODE.JS</span>
+                  <span class="tech-pill">#EXPRESS</span>
+                  <span class="tech-pill">#POSTGRESQL</span>
+                  <span class="tech-pill">#OWASP</span>
+                </div>
+                <a href="https://github.com/niickcodes/ecommerce-security-owasp-lab" target="_blank" rel="noreferrer" class="post-link-btn">
+                  Ver repositório →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 5 -->
+          <article class="post-window project-card" data-lang="TypeScript" data-title="SIVE Sistema Integrado de Vagas Escolares TypeScript Java Spring Boot PostgreSQL LGPD">
+            <div class="post-header">
+              <span class="post-title">SIVE — Sistema Integrado de Vagas Escolares</span>
+              <div class="post-badges">
+                <span class="post-pill">TYPESCRIPT</span>
+                <span class="post-pill">JAVA</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-sive.jpg" alt="Prévia do SIVE — Sistema Integrado de Vagas Escolares" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  O SIVE (Sistema Integrado de Vagas Escolares) é uma plataforma desenvolvida para modernizar e trazer transparência à gestão de solicitações de vagas e filas de espera na educação infantil e no ensino fundamental, permitindo organizar critérios de prioridade e acompanhar cada etapa do atendimento de forma clara.
+                </p>
+                <p>
+                  A arquitetura combina interface em TypeScript com uma API REST em Java 17 LTS e Spring Boot conectada ao PostgreSQL 16 via JDBC nativo. No núcleo da aplicação, utiliza o padrão Strategy para o motor de pontuação, controle de concorrência com transações manuais e proteção de dados sensíveis conforme a LGPD por meio de criptografia AES-256-GCM e tokens assinados com HMAC-SHA256.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#TYPESCRIPT</span>
+                  <span class="tech-pill">#JAVA 17</span>
+                  <span class="tech-pill">#SPRING BOOT</span>
+                  <span class="tech-pill">#POSTGRESQL</span>
+                  <span class="tech-pill">#LGPD</span>
+                </div>
+                <a href="https://github.com/Sistema-Integrado-de-Vagas-Escolares" target="_blank" rel="noreferrer" class="post-link-btn">
+                  Ver repositório →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 6 -->
+          <article class="post-window project-card" data-lang="TypeScript" data-title="zambo-povo-preto api TypeScript Hono Cloudflare Workers D1 R2">
+            <div class="post-header">
+              <span class="post-title">Zambô — API</span>
+              <div class="post-badges">
+                <span class="post-pill">TYPESCRIPT</span>
+                <span class="post-pill">2026</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <div class="post-media">
+                <img src="assets/sys-zambo-api.jpg" alt="Prévia da arquitetura Zambô API" class="post-img" />
+              </div>
+              <div class="post-desc">
+                <p>
+                  API do projeto Ponto de Cultura Zambô, responsável pelo cadastro e autenticação de usuários, gerenciamento de categorias e publicação de documentos oficiais no portal de transparência pública.
+                </p>
+                <p>
+                  Construída em TypeScript com o framework Hono para execução em borda (edge) no Cloudflare Workers, utilizando Cloudflare D1 para armazenamento relacional com migrations e Cloudflare R2 para armazenamento seguro dos arquivos enviados.
+                </p>
+              </div>
+              <div class="post-footer">
+                <div class="post-tech-pills" aria-label="Tecnologias usadas">
+                  <span class="tech-pill">#TYPESCRIPT</span>
+                  <span class="tech-pill">#HONO</span>
+                  <span class="tech-pill">#CLOUDFLARE WORKERS</span>
+                  <span class="tech-pill">#D1</span>
+                  <span class="tech-pill">#R2</span>
+                </div>
+                <a href="https://github.com/zambo-povo-preto/api" target="_blank" rel="noreferrer" class="post-link-btn">
+                  Ver repositório →
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mini Player Flutuante Estilo Playlist.exe -->
+  <aside class="playlist-widget" id="playlistWidget" aria-label="Player de música Lo-Fi">
+    <div class="playlist-titlebar">
+      <span class="playlist-title-text">Playlist.exe</span>
+      <div class="playlist-dots">
+        <button type="button" class="p-dot p-dot-pink" id="playlistMinBtn" title="Minimizar/Expandir player" aria-label="Minimizar ou expandir player"></button>
+        <span class="p-dot p-dot-yellow" aria-hidden="true"></span>
+        <span class="p-dot p-dot-mint" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="playlist-body">
+      <div class="playlist-top">
+        <div class="album-wrap">
+          <div class="cd-disc" id="cdDisc" aria-hidden="true"></div>
+          <div class="album-cover-frame">
+            <img src="assets/hero-cat.jpg" alt="Capa da faixa Lo-Fi" class="album-cover" id="trackCover" />
+          </div>
+        </div>
+
+        <div class="track-info-col">
+          <div class="track-info-box">
+            <div class="track-line">
+              <span class="track-icon" aria-hidden="true">♫</span>
+              <span class="track-name" id="trackTitle">Meia-Noite Lilás</span>
+            </div>
+            <div class="track-line">
+              <span class="track-icon" aria-hidden="true">🎙</span>
+              <span class="track-artist" id="trackArtist">Nicoli Lo-Fi</span>
+            </div>
+          </div>
+          <div class="track-hearts" aria-hidden="true">♡ ♡ ♡ ♡ ♡ ♡ ♡ ♡</div>
+        </div>
+      </div>
+
+      <div class="playlist-progress-row">
+        <span class="time-label" id="currentTimeLabel">00:00</span>
+        <div class="progress-track" id="progressTrack" role="slider" aria-label="Progresso da música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="time-label" id="durationLabel">02:24</span>
+      </div>
+
+      <div class="playlist-controls">
+        <button type="button" class="ctrl-side" id="prevTrackBtn" title="Faixa anterior" aria-label="Faixa anterior">⏮</button>
+        <button type="button" class="ctrl-play" id="playPauseBtn" title="Tocar ou pausar Lo-Fi" aria-label="Tocar ou pausar">▶</button>
+        <button type="button" class="ctrl-side" id="nextTrackBtn" title="Próxima faixa" aria-label="Próxima faixa">⏭</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
